@@ -35,8 +35,6 @@ Run commands from the repository root.
 python scripts/train_dehazing.py --config configs/train_dehazing.json
 ```
 
-The supplied configuration continues from step 3,000 to step 5,000. Set `resume_checkpoint` to the matching initialization checkpoint; the initial 3,000-step training procedure is not included.
-
 **2. Train the detail branch** — `scripts/train_gdcm.py`
 
 ```bash
